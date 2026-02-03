@@ -7,8 +7,15 @@ authors = [
     { name = "Devashish Lal", email = "laldevashish@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "torch>=2.10",
+    "nvidia-cutlass-dsl>=4.3.5",
+    "pytest>=9.0.2",
+]
 
 [build-system]
 requires = ["uv_build>=0.9.28,<0.10.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+managed = false
